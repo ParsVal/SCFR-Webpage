@@ -1,0 +1,9 @@
+node_modules
+.next
+artifacts
+test-results
+package-lock.json
+premium-audit.json
+AGENTS.md
+CLAUDE.md
+next-env.d.ts
